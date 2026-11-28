@@ -45,9 +45,9 @@ permissions:
   contents: write
 jobs:
   release:
-    uses: RetroPortingToolKit/psxrecomp/.github/workflows/title-release.yml@49f6692382dd06d2fae793a994e1f7bbe243a345
+    uses: RetroPortingToolKit/psxrecomp/.github/workflows/title-release.yml@6606221973551b51ec53f96569a3e9538f7f67af
     with:
-      provider-ref: 49f6692382dd06d2fae793a994e1f7bbe243a345
+      provider-ref: 6606221973551b51ec53f96569a3e9538f7f67af
       title: MediEvil Recompiled
       zip-prefix: medievil-recomp
       platforms: '[{"os":"ubuntu-24.04","artifact":"linux-x64","shell":"bash","container":"ubuntu:20.04@sha256:c664f8f86ed5a386b0a340d981b8f81714e21a8b9c73f658c4bea56aa179d54a"},{"os":"windows-2022","artifact":"windows-x64","shell":"msys2
